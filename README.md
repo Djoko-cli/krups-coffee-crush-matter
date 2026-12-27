@@ -50,3 +50,11 @@ machine ouverte et branchée.
 - [docs/RECHERCHE-2026-09-24.md](docs/RECHERCHE-2026-09-24.md) : recherche
   contre-vérifiée sur la machine, Matter et Apple Maison, et sur la sécurité,
   avec ses sources.
+
+## License / Licence
+
+**English.** [MIT](LICENSE): anyone may use, modify and sell this project, provided the copyright and license notice
+is kept. The project's name and logo are not covered.
+
+**Français.** [MIT](LICENSE) : chacun peut utiliser, modifier et vendre ce projet, à condition de garder la mention
+d'auteur et de licence. Le nom et le logo du projet n'en font pas partie.
